@@ -54,7 +54,7 @@ const ctx = canvas.getContext('2d');
 
 let width, height;
 let points = [];
-let numPoints = 164;
+const pointsFor = () => Math.round(width * height / 7900 * 2);
 let speed = 4;      // 1-20 slider -> scaled down
 let lineWidthUI = 8;
 let useAccent = false;
@@ -152,12 +152,13 @@ function loop() {
 }
 
 window.addEventListener('resize', () => {
+  const oldWidth = width;
   resize();
-  initPoints(numPoints);
+  if (width !== oldWidth) initPoints(pointsFor());
 });
 
 resize();
-initPoints(numPoints);
+initPoints(pointsFor());
 loop();
 </script>
 
