@@ -34,11 +34,11 @@ video.addEventListener("ended", () => {
 **Em 2015**, quando eu era IC, estudei a aplicação de **modelos estatísticos**
 em materiais refratários. Foi a primeira vez que eu ouvi falar sobre a
 **_"crise de reprodutibilidade"_** da ciência. A partir daquele momento, soube
-que queria conduzir pesquisa de uma forma que fosse <span class="fa-custom-animation"><i class="fa-solid fa-repeat"></i> **reprodutível**
+que queria conduzir pesquisa de uma forma que fosse <span class="fa-custom-animation" tabindex="0"><i class="fa-solid fa-repeat"></i> **reprodutível**
 <span class="tooltip"> Pesquisa que qualquer pessoa pode repetir. </span></span>,
-<span class="fa-custom-animation"><i class="fa-solid fa-universal-access"></i> **inclusiva**
+<span class="fa-custom-animation" tabindex="0"><i class="fa-solid fa-universal-access"></i> **inclusiva**
 <span class="tooltip"> Pesquisa que qualquer pessoa pode verificar e desenvolver. </span></span> e 
-<span class="fa-custom-animation"><i class="fa-solid fa-box-open"></i> **aberta**
+<span class="fa-custom-animation" tabindex="0"><i class="fa-solid fa-box-open"></i> **aberta**
 <span class="tooltip"> Pesquisa que qualquer pessoa pode acessar e usar. </span></span>. 
 
 Também passei a perceber que esse tipo de mentalidade em um grupo de pesquisa

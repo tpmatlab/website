@@ -34,11 +34,11 @@ problems** in these areas. To that end, we leverage multiple **open-source**
 software, *from building numerical models*, *acquiring experimental data*, to
 *post-processing and visualization*. We also take this open mindset to all
 of our research and teaching activities, promoting 
-<span class="fa-custom-animation"><i class="fa-solid fa-repeat"></i> **reproducible**
+<span class="fa-custom-animation" tabindex="0"><i class="fa-solid fa-repeat"></i> **reproducible**
 <span class="tooltip"> Research that anyone can repeat. </span></span>,
-<span class="fa-custom-animation"><i class="fa-solid fa-universal-access"></i> **inclusive**
+<span class="fa-custom-animation" tabindex="0"><i class="fa-solid fa-universal-access"></i> **inclusive**
 <span class="tooltip"> Research that anyone can verify and build upon. </span></span>, and 
-<span class="fa-custom-animation"><i class="fa-solid fa-box-open"></i> **open
+<span class="fa-custom-animation" tabindex="0"><i class="fa-solid fa-box-open"></i> **open
 science**
 <span class="tooltip"> Research that anyone can access and use. </span></span>.
 

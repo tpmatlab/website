@@ -33,11 +33,11 @@ When I was an undergraduate researcher I studied the application of
 **statistical models** in refractory materials. It was the first time that I
 heard about the **_"reproducibility crisis"_** in science. From that moment I
 knew that I wanted to conduct research in a way that was
-<span class="fa-custom-animation"><i class="fa-solid fa-repeat"></i> **reproducible**
+<span class="fa-custom-animation" tabindex="0"><i class="fa-solid fa-repeat"></i> **reproducible**
 <span class="tooltip"> Research that anyone can repeat. </span></span>,
-<span class="fa-custom-animation"><i class="fa-solid fa-universal-access"></i> **inclusive**
+<span class="fa-custom-animation" tabindex="0"><i class="fa-solid fa-universal-access"></i> **inclusive**
 <span class="tooltip"> Research that anyone can verify and build upon. </span></span>, and 
-<span class="fa-custom-animation"><i class="fa-solid fa-box-open"></i> **open**
+<span class="fa-custom-animation" tabindex="0"><i class="fa-solid fa-box-open"></i> **open**
 <span class="tooltip"> Research that anyone can access and use. </span></span>. 
 
 I also grew to the realization that such an environment would enable me to 

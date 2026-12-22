@@ -35,11 +35,11 @@ computacionais e experimentos avançados para **resolver problemas** nessas
 construção de modelos numéricos* e *aquisição de dados experimentais* até *o
 pós-processamento e a visualização*. Também adotamos essa mentalidade aberta
 para as nossas atividades de pesquisa e ensino, promovendo uma ciência
-<span class="fa-custom-animation"><i class="fa-solid fa-repeat"></i> **reprodutível**
+<span class="fa-custom-animation" tabindex="0"><i class="fa-solid fa-repeat"></i> **reprodutível**
 <span class="tooltip"> Pesquisa que qualquer pessoa pode repetir. </span></span>,
-<span class="fa-custom-animation"><i class="fa-solid fa-universal-access"></i> **inclusiva**
+<span class="fa-custom-animation" tabindex="0"><i class="fa-solid fa-universal-access"></i> **inclusiva**
 <span class="tooltip"> Pesquisa que qualquer pessoa pode verificar e desenvolver. </span></span> e 
-<span class="fa-custom-animation"><i class="fa-solid fa-box-open"></i> **aberta**
+<span class="fa-custom-animation" tabindex="0"><i class="fa-solid fa-box-open"></i> **aberta**
 <span class="tooltip"> Pesquisa que qualquer pessoa pode acessar e usar. </span></span>.
 
 <div class="callout">

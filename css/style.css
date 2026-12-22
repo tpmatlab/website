@@ -572,7 +572,7 @@ blockquote > * + *, figure > * + *, .callout > * + * {
   transition: opacity .5s ease,
               transform .5s ease,
               visibility .5s;
-  background-color: mix(in srgb, white 90%, transparent);
+  background-color: color-mix(in srgb, white 90%, transparent);
   padding: 0.1em 0.3em;
   line-height: 1.;
   border: 2px solid var(--color-dark);
@@ -580,7 +580,7 @@ blockquote > * + *, figure > * + *, .callout > * + * {
   font-size: var(--size--1);
 }
 
-.fa-custom-animation:hover .tooltip {
+.fa-custom-animation:is(:hover, :focus) .tooltip {
   opacity: 1;
   visibility: visible;
 }
@@ -638,6 +638,20 @@ blockquote > * + *, figure > * + *, .callout > * + * {
 }
 
 @media (max-width: 600px) {
+
+  .fa-custom-animation:is(:hover, :focus) {
+    animation: none;
+  }
+  .tooltip {
+    position: fixed;
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+    transform: none;
+    white-space: normal;
+    text-align: center;
+    z-index: 10;
+  }
   nav a {
     font-size: calc(clamp(0.75rem, 2vw + 0.5rem, var(--size-0)) * 0.85);
   }
