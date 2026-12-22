@@ -55,7 +55,7 @@ Following our <a target="_blank" href="https://www.compgeolab.org/manual/">
 To help **develop** and **improve** the manual, the team members are expected to  
 **carefully** read it and provide **feedback**, **suggestions**, and
 **modifications**. To that end, check out the 
-[**Contributing Guide**](https://github.com/compgeolab/website/blob/main/CONTRIBUTING.md)
+[**Guia de Contribuição**](https://github.com/tpmatlab/website/blob/main/CONTRIBUTING.md)
 for this website.
 
 <div class="callout" style="text-align: justify;">

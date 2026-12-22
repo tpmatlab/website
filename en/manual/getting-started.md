@@ -7,7 +7,7 @@ title: <i class="fa-solid fa-flag-checkered title-fa"></i>Getting started <i cla
 <div class="lead">
 
 _When you first join the lab (ideally within the first few weeks), you will have
-a **meeting with Leo** to introduce lab protocols, set expectations, add you to
+a **meeting with Murilo** to introduce lab protocols, set expectations, add you to
 communication channels, etc. It's also a good idea to read the lists below for
 tips on what you should do and how to get accommodated in São Carlos._
 

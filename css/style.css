@@ -42,6 +42,9 @@
 
 html, body {
   max-width: 100%;
+}
+
+html {
   overflow-x: hidden;
 }
 
@@ -752,7 +755,7 @@ blockquote > * + *, figure > * + *, .callout > * + * {
     font-size: var(--size-0);
   }
 
-  .content-wide {
+  header .content-wide {
   height: 60px;
   transition: height 0.35s ease-in;
 
