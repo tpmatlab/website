@@ -38,7 +38,7 @@ e sem comportamentos agressivos (por exemplo, revirar os olhos).
 
 Se você estiver sendo assediado, perceber que outra pessoa está sendo assediada
 ou tiver qualquer outra preocupação, entre em contato imediatamente com
-[Murilo Henrique Moreira]({{ site["pt/team/index"].path|relative_to(page.path) }}#MuriloHMoreira).
+[Murilo]({{ site["pt/team/index"].path|relative_to(page.path) }}#MuriloHMoreira).
 
 Para questões oficiais ou se o Murilo for a causa de sua preocupação, entre em
 contato com [Ouvidoria UFSCar](https://www.ouvidoria.ufscar.br/pt-br).

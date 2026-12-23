@@ -53,6 +53,10 @@
   <a class="banner-link" href="{{ site[id].path|relative_to(page.path) }}">{{ site[id].title }}</a>
 {%- endmacro -%}
 
+{%- macro page_link_url(id, page, site, text) -%}
+  <a href="{{ site[id].path|relative_to(page.path) }}">{{ text }}</a>
+{%- endmacro -%}
+
 {%- macro page_link(id, page, site) -%}
   <a href="{{ site[id].path|relative_to(page.path) }}">{{ site[id].title }}</a>
 {%- endmacro -%}

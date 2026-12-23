@@ -1,5 +1,5 @@
 ---
-title: <i class="fa-solid fa-book title-fa"></i>Lab manual
+title: <i class="fa-solid fa-book title-fa"></i>TPMaT manual
 toc:
    - title: Handbook
      pages:
