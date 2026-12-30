@@ -10,7 +10,7 @@ template: team.html
 Estamos formando uma equipe talentosa de pesquisadores e estudantes para
 trabalhar com fenômenos de transporte em ciência e engenharia de materiais, e
 para montar o próprio laboratório. Se você tem interesse em se juntar à nossa
-equipe, consulte nosso {{ macros.page_link("pt/manual/index", page, site) }}
+equipe, consulte nosso <br> {{ macros.page_link("pt/manual/index", page, site) }}
 para mais informações, ou [<i class="fa-solid fa-at"></i>entre em contato conosco diretamente](mailto:murilo.moreira@ufscar.br).
 
 </div>
